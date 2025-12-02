@@ -1,0 +1,23 @@
+{
+  "name": "repeating-decimals",
+  "version": "1.0.0",
+  "description": "TypeScript library for handling numbers with repeating decimals",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "repdec": "dist/repl.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "repl": "ts-node src/repl.ts",
+    "test": "jest"
+  },
+  "keywords": ["decimal", "repeating", "fraction", "rational", "math"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
